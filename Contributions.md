@@ -8,6 +8,10 @@ Antes de comenzar, asegúrate de tener instaladas las siguientes herramientas y 
 - Git
 - Editor de código (VS Code, IntelliJ IDEA, ...)
 
+> [!TIP]
+> Si utilizar IntelliJ no será necesario instalar Maven y Git, ya que vienen integrados.
+
+
 ## 2. Configuración
 
 ### 2.1. Archivo `settings.xml`
@@ -67,4 +71,8 @@ Para generar el token personal necesario para la autenticación en GitHub Packag
 ## 3. Guía para contribuir
 Si deseas contribuir al proyecto, sigue estas recomendaciones:
 - **Clona el proyecto**: Utiliza Git para clonar el repositorio en tu entorno local.
-- **Crea una rama de trabajo**: Trabaja en una rama nueva basada en la rama `develop` para cada nueva característica o corrección. En este proyecto seguimos un modelo de ramas basado en [GitFlow](). 
+- **Crea una rama de trabajo**: Trabaja en una rama nueva basada en la rama `develop` para cada nueva característica o corrección. En este proyecto seguimos un modelo de ramas basado en [GitFlow](../GitFlow). 
+- **Añade tu código**: Añade todos los cambios a la nueva rama y actualiza el [CHANGELOG.md](https://keepachangelog.com/es-ES/1.0.0/) con el detalle de los cambios realizados.
+- **Crea un Pull Request (PR)**: Una vez completados y probados los cambios, crea un PR a la rama `develop` para revisión y discusión.
+
+
