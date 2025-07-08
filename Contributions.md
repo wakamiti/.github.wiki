@@ -9,7 +9,7 @@ Antes de comenzar, asegúrate de tener instaladas las siguientes herramientas y 
 - Editor de código (VS Code, IntelliJ IDEA, ...)
 
 > [!TIP]
-> Si utilizar IntelliJ no será necesario instalar Maven y Git, ya que vienen integrados.
+> Si utilizas IntelliJ no será necesario instalar Maven , ya que viene integrado.
 
 
 ## 2. Configuración
