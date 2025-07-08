@@ -6,9 +6,9 @@ El modelo utilizado para gestionar las ramas de Git es GitFlow.
 
 - `fix/*`, `feat/*`, `refact/*`: Son ramas temporales utilizadas, respectivamente, para corregir errores, desarrollar nuevas funcionalidades y realizar refactorizaciones de código. Estas ramas deben crearse a partir de ```develop```, fusionarse nuevamente en ella y eliminarse una vez completado el trabajo.
 
-- `release/vX.X.X`: Son ramas temporales donde se aplican los ajustes finales antes de publicar una nueva versión. Estas ramas deben crearse a partir de `develop`, fusionarse en `main` y eliminarse una vez que estén listas.
+- `release/vX.Y.Z`: Son ramas temporales donde se aplican los ajustes finales antes de publicar una nueva versión. Estas ramas deben crearse a partir de `develop`, fusionarse en `main` y eliminarse una vez que estén listas.
 
-- `hotfix/*`: Son ramas temporales utilizadas para corregir errores críticos de una versión publicada anteriormente. Estas deben crearse a partir de `main`, fusionarse de vuelta y eliminarse tras completar la corrección.
+- `hotfix/vX.Y.Z`: Son ramas temporales utilizadas para corregir errores críticos de una versión publicada anteriormente. Estas deben crearse a partir de `main`, fusionarse de vuelta y eliminarse tras completar la corrección.
 
 A continuación, se muestra un diagrama que representa el flujo:
 
