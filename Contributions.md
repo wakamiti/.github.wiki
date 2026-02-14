@@ -3,13 +3,9 @@ Este documento tiene como finalidad brindar toda la información necesaria para 
 ## 1. Requisitos
 
 Antes de comenzar, asegúrate de tener instaladas las siguientes herramientas y configuraciones básicas en tu máquina:
-- Java JDK 17
-- Maven
+- Java JDK 25
 - Git
 - Editor de código (VS Code, IntelliJ IDEA, ...)
-
-> [!TIP]
-> Si utilizas IntelliJ no será necesario instalar Maven , ya que viene integrado.
 
 
 ## 2. Configuración
