@@ -71,4 +71,9 @@ Si deseas contribuir al proyecto, sigue estas recomendaciones:
 - **Añade tu código**: Añade todos los cambios a la nueva rama y actualiza el [CHANGELOG.md](https://keepachangelog.com/es-ES/1.0.0/) con el detalle de los cambios realizados.
 - **Crea un Pull Request (PR)**: Una vez completados y probados los cambios, crea un PR a la rama `develop` para revisión y discusión.
 
-
+## 4. Iniciar repositorio
+```
+mvn wrapper:wrapper -Dmaven="3.9.16"
+git add .mvn mvnw*
+git update-index --chmod=+x mvnw mvnw.cmd
+```
